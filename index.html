@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flow Orange — Evento de Expansão</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ───── HEADER / NAV ───── -->
+  <header class="site-header fixed top-0 left-0 right-0 z-50">
+    <div class="flex items-center justify-between px-6" style="height: 72px;">
+      <a href="#">
+        <img src="assets/images/logo.png" alt="Flow Orange" class="object-contain" style="width: 160px; height: 68px; object-fit: contain;" />
+      </a>
+
+      <nav class="hidden md:flex gap-8 text-sm tracking-wide site-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Processo</a>
+        <a href="#precos">Preços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="#precos" class="btn-primary px-5 py-2 rounded-full text-sm hidden md:block">
+        Começar agora
+      </a>
+
+      <!-- Botão hamburger (mobile) -->
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Abrir menu" aria-expanded="false">
+        <span class="block w-6 h-0.5" style="background: var(--green);"></span>
+        <span class="block w-6 h-0.5" style="background: var(--green);"></span>
+        <span class="block w-6 h-0.5" style="background: var(--green);"></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile expandido -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 pt-1 flex flex-col gap-1 text-sm tracking-wide mobile-menu-bg">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#precos">Preços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+      <a href="#precos" class="btn-primary px-5 py-2 rounded-full text-sm text-center mt-3">Começar agora</a>
+    </div>
+  </header>
+
+  <!-- ───── HERO ───── -->
+  <section class="hero-split">
+    <img src="assets/images/CASA 2.jpeg" alt="" class="hero-video-bg" />
+    <div class="hero-video-overlay"></div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1 class="hero-h1 fade-up" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; letter-spacing: -0.02em;">
+          Flow Orange
+        </h1>
+
+        <p class="hero-sub fade-up" data-delay="0.12">
+          4 dias de imersão, cura e expansão em Tijucas, SC.
+        </p>
+
+        <div class="hero-ctas fade-up" data-delay="0.32">
+          <a href="https://mpago.li/16DtnaU" target="_blank" rel="noopener" class="btn-primary px-8 py-3 rounded-full text-sm">Garantir Vaga</a>
+          <a href="#sobre" class="btn-outline-hero px-8 py-3 rounded-full text-sm">Informações</a>
+        </div>
+
+        <div class="urgency-badge fade-up" data-delay="0.48">
+          <span class="urgency-dot"></span>
+          <span class="urgency-text">Apenas 5 vagas disponíveis</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ───── SERVIÇOS ───── -->
+  <section id="servicos" class="servicos-section py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="servicos-evento-layout">
+
+        <div class="fade-up">
+          <p class="section-label">O evento</p>
+          <h2 class="text-gradient text-4xl md:text-5xl font-black leading-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+            Você está pronto para o evento<br/>que mudará sua vida?
+          </h2>
+          <p class="servicos-parcela" style="text-align:left; margin-top:1.75rem;">
+            Parcelamos em<br/><strong>12x no cartão</strong>
+          </p>
+        </div>
+
+        <img src="assets/images/TATI.jpg" alt="Tati" class="helio-img fade-up" data-delay="0.15" />
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── PROCESSO ───── -->
+  <section id="processo" class="py-32 px-6 max-w-4xl mx-auto">
+    <div class="sun-divider mb-16 fade-up">
+      <img src="assets/images/logo.png" alt="" aria-hidden="true" class="object-contain opacity-70" style="width:88px;height:88px;" />
+    </div>
+
+    <div class="text-center mb-14 fade-up">
+      <h2 class="text-gradient text-4xl md:text-5xl font-bold" style="font-family: 'Plus Jakarta Sans', sans-serif;">Enfrentando Isso?</h2>
+    </div>
+
+    <div class="space-y-8">
+
+      <div class="flex gap-6 items-center processo-card rounded-2xl p-6 fade-up">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-black text-lg step-number" aria-hidden="true">1</div>
+        <div>
+          <h3 class="step-title text-lg font-bold mb-1">Falta de liberdade</h3>
+          <p class="text-sm leading-relaxed body-text"></p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-center processo-card rounded-2xl p-6 fade-up" data-delay="0.1">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-black text-lg step-number" aria-hidden="true">2</div>
+        <div>
+          <h3 class="step-title text-lg font-bold mb-1">Escassez financeira</h3>
+          <p class="text-sm leading-relaxed body-text"></p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-center processo-card rounded-2xl p-6 fade-up" data-delay="0.2">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-black text-lg step-number" aria-hidden="true">3</div>
+        <div>
+          <h3 class="step-title text-lg font-bold mb-1">Limitações pessoais</h3>
+          <p class="text-sm leading-relaxed body-text"></p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-center processo-card rounded-2xl p-6 fade-up" data-delay="0.3">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center font-black text-lg step-number" aria-hidden="true">4</div>
+        <div>
+          <h3 class="step-title text-lg font-bold mb-1">Falta de magnetismo pessoal</h3>
+          <p class="text-sm leading-relaxed body-text"></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───── SOBRE ───── -->
+  <section id="sobre" class="sobre-section py-32 px-6 max-w-5xl mx-auto">
+    <div class="sun-divider mb-16 fade-up">
+      <img src="assets/images/logo.png" alt="" aria-hidden="true" class="object-contain opacity-70" style="width:88px;height:88px;" />
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="fade-up">
+        <p class="section-label">Sobre o evento</p>
+        <h2 class="text-gradient text-4xl md:text-5xl font-bold leading-tight mb-6" style="font-family: 'Plus Jakarta Sans', sans-serif; padding-bottom: 0.12em;">
+          O que é o<br/>Flow Orange?
+        </h2>
+        <p class="body-text leading-relaxed mb-4">
+          O <strong class="brand-strong">Flow Orange</strong> é um evento que reúne profissionais da espiritualidade, para abordar vastos temas, festejar e se expressar durante <strong class="brand-strong">4 dias</strong> em uma casa no campo de <strong class="brand-strong">Tijucas, SC</strong>.
+        </p>
+        <p class="body-text leading-relaxed">
+          Entre as práticas do evento, estão: <strong class="brand-strong">Sound Healing</strong>, <strong class="brand-strong">Yoga</strong>, <strong class="brand-strong">mapas e leituras numerológicas</strong>, <strong class="brand-strong">roda de música</strong>, entre outros.
+        </p>
+      </div>
+
+      <div class="sobre-foto-wrapper fade-up" data-delay="0.15">
+        <img src="assets/images/HELIO.jpg" alt="Hélio" class="helio-img" />
+        <div class="sobre-testimonial">
+          <div class="sobre-testimonial-header">
+            <div class="sobre-testimonial-avatar" id="alessandra-avatar">
+              <img src="assets/images/ALE.img.png" alt="Alessandra Almeida" />
+            </div>
+            <strong class="sobre-testimonial-name">Alessandra Almeida</strong>
+          </div>
+          <p class="sobre-testimonial-text">"O soundhealing, conduzido pelo Hélio e pela querida Tati, foi uma das experiências mais marcantes e que me ajudou a reconectar com partes de mim que estavam esquecidas e, ouso dizer, bloqueadas."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── PREÇOS ───── -->
+  <section id="precos" class="section-alt pt-32 pb-12 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="sun-divider mb-16 fade-up">
+        <img src="assets/images/logo.png" alt="" aria-hidden="true" class="object-contain opacity-70" style="width:88px;height:88px;" />
+      </div>
+      <div class="text-center mb-14 fade-up">
+        <p class="section-label">Investimento</p>
+        <h2 class="text-gradient text-4xl md:text-5xl font-bold" style="font-family: 'Plus Jakarta Sans', sans-serif;">Valor para participar</h2>
+        <p class="mt-4 text-sm max-w-md mx-auto secondary-text">Hospedagem e transporte de Florianópolis para Tijucas incluso.</p>
+      </div>
+
+      <div class="servicos-evento-layout">
+
+        <div class="sobre-foto-wrapper fade-up" data-delay="0.1">
+          <img src="assets/images/ariana.jpeg" alt="Ariana" class="helio-img" />
+          <div class="sobre-testimonial">
+            <div class="sobre-testimonial-header">
+              <div class="sobre-testimonial-avatar">
+                <img src="assets/images/ariana2.png" alt="Ariana Cruz" />
+              </div>
+              <strong class="sobre-testimonial-name">Ariana Cruz</strong>
+            </div>
+            <p class="sobre-testimonial-text">"O Flow foi uma experiência que transformou o meu olhar sobre muitas coisas, principalmente sobre estar mais atenta aos mínimos sinais que o universo me dá diariamente. Com certeza voltei com a mediunidade mais aflorada e alguns véus retirados. Muitas oportunidades surgiram desde então, em todos os âmbitos e eu estou aproveitando cada uma delas."</p>
+          </div>
+        </div>
+
+        <div class="card-glow card-featured price-card rounded-2xl p-10 fade-up" style="width: 100%;">
+
+          <p class="price-label" style="color: var(--orange);">Investimento</p>
+          <p style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--green-dark); margin-bottom: 0.25rem;">Flow Orange</p>
+          <p style="font-size: 0.85rem; color: #6b7c9e; margin-bottom: 1.5rem;">17, 18, 19 e 20 de setembro</p>
+          <div class="mb-6">
+            <p class="price-value">
+              <span style="font-size: 0.45em; font-weight: 600; vertical-align: middle; color: var(--green-light); -webkit-text-fill-color: var(--green-light);">12x de </span><span class="text-gradient">R$273,73</span>
+            </p>
+            <p class="price-period">ou R$ 2.690 à vista</p>
+          </div>
+          <ul class="mb-8 space-y-1">
+          </ul>
+          <a href="https://mpago.li/16DtnaU" target="_blank" rel="noopener" class="price-btn price-btn-primary px-6 py-3 rounded-xl text-sm text-center block mt-auto">
+            Quero evoluir →
+          </a>
+          <div style="display:flex; align-items:center; justify-content:center; gap:0.5rem; margin-top:1.25rem; padding:0.5rem 1.25rem; background:#ef4444; border-radius:999px; animation:badge-blink 1.2s ease-in-out infinite; position:relative; overflow:hidden;">
+            <div style="width:8px; height:8px; border-radius:50%; background:#fff; flex-shrink:0;"></div>
+            <span style="color:#fff; font-size:0.8rem; font-weight:700; letter-spacing:0.05em; position:relative; z-index:2;">Apenas 5 vagas disponíveis</span>
+            <div style="content:''; position:absolute; inset:0; background:url('assets/images/cloud.png') center/cover no-repeat; opacity:0.9; mix-blend-mode:soft-light; pointer-events:none;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── GALERIA ───── -->
+  <section id="galeria" class="pt-12 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="sun-divider mb-16 fade-up">
+        <img src="assets/images/logo.png" alt="" aria-hidden="true" class="object-contain opacity-70" style="width:88px;height:88px;" />
+      </div>
+      <div class="text-center mb-14 fade-up">
+        <p class="section-label">Momentos</p>
+        <h2 class="text-gradient text-4xl md:text-5xl font-bold" style="font-family: 'Plus Jakarta Sans', sans-serif;">Galeria Flow Orange</h2>
+      </div>
+      <div class="galeria-slide-outer fade-up">
+        <button class="galeria-arrow" id="galPrev" aria-label="Anterior">&#8249;</button>
+        <div class="galeria-slide-wrapper">
+          <div class="galeria-slide-track" id="galTrack">
+            <!-- slides carregados automaticamente do Google Drive -->
+          </div>
+        </div>
+        <button class="galeria-arrow" id="galNext" aria-label="Próximo">&#8250;</button>
+      </div>
+      <div class="galeria-dots" id="galDots"></div>
+    </div>
+  </section>
+
+  <!-- ───── DEPOIMENTOS ───── -->
+  <section id="depoimentos" class="pt-12 pb-32 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="sun-divider mb-16 fade-up">
+        <img src="assets/images/logo.png" alt="" aria-hidden="true" class="object-contain opacity-70" style="width:88px;height:88px;" />
+      </div>
+      <div class="text-center mb-14 fade-up">
+        <p class="section-label">O que dizem sobre nós</p>
+        <h2 class="text-gradient text-4xl md:text-5xl font-bold" style="font-family: 'Plus Jakarta Sans', sans-serif;">Depoimentos</h2>
+      </div>
+
+      <div class="dep-carousel-outer fade-up">
+        <button class="dep-arrow" id="depPrev" aria-label="Anterior">&#8249;</button>
+        <div class="dep-carousel-wrapper">
+          <div class="dep-track" id="depTrack">
+
+            <!-- Depoimento 1 -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">O soundhealing, conduzido pelo Hélio e pela querida Tati, foi uma das experiências mais marcantes e que me ajudou a reconectar com partes de mim que estavam esquecidas e, ouso dizer, bloqueadas.</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/ALE.img.png" alt="Alessandra Almeida" />
+                </div>
+                <div>
+                  <strong class="dep-name">Alessandra Almeida</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depoimento 2 — Ariana Cruz -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">É até difícil escolher um único momento, pois a vibração estava tão alta, mesmo nos momentos mais simples, mas vou escolher dois. A noite da fogueira, todos ali em volta do nosso mestre Caio, ouvindo cada palavra dele, foi emocionante. E a prática com sound healing foi tão profundo, foi um mergulho no meu eu mais profundo. Pude acessar partes da minha consciência que nunca antes tinha conseguido.</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/ariana2.png" alt="Ariana Cruz" />
+                </div>
+                <div>
+                  <strong class="dep-name">Ariana Cruz</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depoimento 3 — Ariana Cruz -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">Antes mesmo de vivenciar o Flow, eu e muitos que se preparavam para o encontro sentia que não voltaríamos os mesmos. Realmente foi um divisor de águas para mim. Conhecer pessoalmente pessoas tão distintas e ao mesmo tempo vibrando em frequências tão parecidas, com certeza me ajudou a expandir a minha consciência ainda mais. As egrégoras presentes naqueles dias em que estivemos reunidos, não estava ali por acaso, veio para nos transformar a forma como vivemos, sentimos e enxergamos à realidade ao nosso redor. Não dá para explicar, só compreenderá quem experienciar.</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/ariana2.png" alt="Ariana Cruz" />
+                </div>
+                <div>
+                  <strong class="dep-name">Ariana Cruz</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depoimento 4 — Maria Martins -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">O momento mais marcante do flow pra mim foi desde a chegada na ilha vi muitas sincronias, mas quando estávamos todos no deck ouvindo o barulho do mar e conversando eu percebi que ali estava criando uma nova realidade na minha vida.</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/mariaM.png" alt="Maria Martins" />
+                </div>
+                <div>
+                  <strong class="dep-name">Maria Martins</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depoimento 5 — Alessandra Almeida -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">O Flow foi um divisor de águas para mim. Não foi sobre aprender algo novo. Foi sobre lembrar quem eu sou. Caio criou um espaço seguro para que cada pessoa pudesse viver sua própria experiência, sem fórmulas ou respostas prontas. Voltei de Florianópolis mais consciente, mais presente e com uma percepção muito maior do meu potencial de criação e manifestação. Agora é esperar pela segunda edição! Setembro, só vem!</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/ALE.img.png" alt="Alessandra Almeida" />
+                </div>
+                <div>
+                  <strong class="dep-name">Alessandra Almeida</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depoimento 6 — Maria Martins -->
+            <div class="dep-card">
+              <div class="dep-quote">"</div>
+              <p class="dep-text">Aprendi a levar a vida com mais leveza e diversão, dar risada e fazer as pessoas rirem mais, além disso incluir desde o alimento até os pensamentos coisas que remetam a prosperidade! Podem surgir imprevistos no caminho, medo de sair de casa ou da zona de conforto, mas é uma realidade de muita alegria, aprendizados e diversão. As vezes pensamos que estamos sozinhos nessa jornada mas no flow senti que ganhei grandes amigos e o melhor, pessoas que vão te encorajar na sua missão e elevar a frequência um do outro. Muitos sentiram movimentações grandes e outros de maneira mais sútil mas isso não quer dizer que nada mudou, a mudança vem aos poucos e com todas as palavras digo: vale a pena cada segundo, já estou com saudades!</p>
+              <div class="dep-card-footer">
+                <div class="dep-avatar">
+                  <img src="assets/images/mariaM.png" alt="Maria Martins" />
+                </div>
+                <div>
+                  <strong class="dep-name">Maria Martins</strong>
+                  <span class="dep-stars">★★★★★</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <button class="dep-arrow" id="depNext" aria-label="Próximo">&#8250;</button>
+      </div>
+      <div class="dep-dots" id="depDots"></div>
+    </div>
+  </section>
+
+  <!-- ───── CTA CENTRAL ───── -->
+  <section class="cta-full-dark py-28 px-6 text-center">
+    <img src="assets/images/logo.png" alt="" role="presentation" class="w-40 h-40 object-contain mx-auto mb-8 opacity-85 logo-glow fade-up" />
+    <h2 class="cta-gradient text-4xl md:text-6xl font-black max-w-2xl mx-auto leading-tight mb-6 fade-up" style="font-family: 'Plus Jakarta Sans', sans-serif;" data-delay="0.1">
+      Você está pronto para o evento<br/><em>que mudará sua vida?</em>
+    </h2>
+    <p class="mb-6 max-w-md mx-auto text-sm leading-relaxed fade-up" style="color: #c8d8f8;" data-delay="0.2">
+      Cada marca que criamos é única e irrepetível — assim como você.
+    </p>
+    <div class="urgency-badge mx-auto mb-8 fade-up" data-delay="0.25">
+      <span class="urgency-dot"></span>
+      <span class="urgency-text">Apenas 5 vagas disponíveis</span>
+    </div>
+    <a href="#precos" class="btn-primary px-10 py-4 rounded-full text-base inline-block fade-up" data-delay="0.3" style="position:relative;z-index:1;">
+      Ver pacotes e preços ✦
+    </a>
+  </section>
+
+  <!-- ───── CONTATO ───── -->
+  <section id="contato" class="contato-section py-24 px-6">
+    <div class="contato-grid">
+
+      <!-- Esquerda: info -->
+      <div class="contato-info fade-up">
+        <img src="assets/images/logo.png" alt="Flow Orange" class="logo-contato" />
+        <h3 class="contato-gradient">Vamos criar algo incrível juntos.</h3>
+        <p class="contato-desc">Cada marca que criamos é única e irrepetível — assim como você. Preencha o formulário e entraremos em contato em até 24h.</p>
+        <div class="contato-social">
+          <a href="#">Instagram</a>
+          <a href="https://wa.me/5548984652552" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:">E-mail</a>
+        </div>
+      </div>
+
+      <!-- Direita: formulário — troque action="#" por action="https://formsubmit.co/seu@email.com" -->
+      <form action="#" method="POST" class="space-y-4 fade-up" data-delay="0.15">
+        <p class="section-label mb-5">Vamos conversar</p>
+        <div>
+          <label for="nome" class="contato-label">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required class="contato-input w-full rounded-xl px-4 py-3 text-sm outline-none" />
+        </div>
+        <div>
+          <label for="email" class="contato-label">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seu@email.com" required class="contato-input w-full rounded-xl px-4 py-3 text-sm outline-none" />
+        </div>
+        <div>
+          <label for="mensagem" class="contato-label">Conte sobre sua marca</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="O que é sua marca, qual seu propósito..." required class="contato-input w-full rounded-xl px-4 py-3 text-sm outline-none resize-none"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full py-4 rounded-xl text-sm mt-2">
+          Enviar mensagem ✦
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="site-footer py-8 px-6 text-center text-xs">
+    <img src="assets/images/logo.png" alt="Flow Orange" class="h-8 w-8 object-contain mx-auto mb-3 opacity-40" />
+    © <span id="year"></span> Flow Orange · Todos os direitos reservados · Evento de Expansão
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a id="whatsapp-btn" href="https://wa.me/5548984652552" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
